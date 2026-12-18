@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Master MALIA · Julien Jacques</title>
+  <meta name="description" content="Julien Jacques, Full Professor in Statistics at Université Lumière Lyon 2.">
+  <meta name="author" content="Julien Jacques">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b59c3'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>JJ</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">Julien <span>Jacques</span></a>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="const l=document.querySelector('.nav-links');l.classList.toggle('open');this.setAttribute('aria-expanded',l.classList.contains('open'))">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="software.html">Software</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="malia.html" aria-current="page">M2 MALIA</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <p class="section-label">Master 2 Informatique</p>
+    <h1 class="page-title">MALIA</h1>
+    <p class="page-lead">MAchine Learning pour l'Intelligence Artificielle, Université Lumière Lyon 2. Les cours sont en français.</p>
+
+    <div class="grid" style="grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items:start" id="malia-top">
+      <video class="video" controls preload="metadata">
+        <source src="https://eric.univ-lyon2.fr/jjacques/Download/MALIA/Master%20MALIA.mp4" type="video/mp4">
+      </video>
+      <div class="card">
+        <p class="section-label">Documents</p>
+        <div class="pills" style="flex-direction:column; align-items:flex-start">
+          <a class="pill primary" href="https://eric.univ-lyon2.fr/jjacques/Download/MALIA/presentation-master-info-lyon2-MALIA.pdf">Plaquette de présentation</a>
+          <a class="pill" href="https://eric.univ-lyon2.fr/jjacques/Download/MALIA/2025-26%20M2%20MALIA.pdf">Calendrier 2025-26</a>
+          <a class="pill" href="https://eric.univ-lyon2.fr/jjacques/Download/MALIA/Syllabus-MALIA.pdf">Syllabus des cours</a>
+          <a class="pill" href="https://icom.univ-lyon2.fr/formation/master-2-informatique-machine-learning-pour-lintelligence-artficielle-mlai">Page officielle du master</a>
+        </div>
+      </div>
+    </div>
+    <style>@media (max-width: 760px) { #malia-top { grid-template-columns: 1fr !important; } }</style>
+
+    <h2>Programme</h2>
+    <ul class="tags">
+      <li>Deep learning</li><li>Network data analytics</li><li>Model-based learning</li><li>Advanced supervised learning</li>
+      <li>Manifold learning</li><li>Representation learning for NLP</li><li>Big data management and analytics</li>
+      <li>Optimization</li><li>Interpretability and explainability</li><li>Temporal data analysis</li>
+    </ul>
+
+    <h2>Remise à niveau</h2>
+    <div class="prose">
+      <p>Le master forme les étudiants aux techniques récentes en Machine Learning. Il demande des pré-requis en informatique et en mathématiques appliquées. Voici la liste de ces compétences, qui doivent être maîtrisées avant de débuter le master, avec des liens vers des cours en ligne ou des chapitres d'ouvrages pour vous mettre à niveau si besoin.</p>
+    </div>
+    <div class="grid grid-3 prose">
+      <div class="card"><h3 style="margin-top:0">Algèbre linéaire</h3><ul><li>Chapitre 2 du <a href="https://mml-book.github.io/">MML book</a></li></ul></div>
+      <div class="card"><h3 style="margin-top:0">Optimisation continue</h3><ul><li>Chapitre 7 du <a href="https://mml-book.github.io/">MML book</a></li></ul></div>
+      <div class="card"><h3 style="margin-top:0">Probabilités</h3><ul><li>En français : wikistat <a href="http://wikistat.fr/pdf/st-l-inf-probas.pdf">Probabilités élémentaires</a></li><li>En anglais : chapitres 1 et 2 de Bishop 2006 (voir ci-dessous)</li></ul></div>
+      <div class="card"><h3 style="margin-top:0">Statistique inférentielle</h3><ul><li>wikistat <a href="http://wikistat.fr/pdf/st-l-inf-estim.pdf">Estimation statistique</a> et éventuellement <a href="http://wikistat.fr/pdf/st-l-inf-tests.pdf">Tests statistiques</a></li></ul></div>
+      <div class="card"><h3 style="margin-top:0">Modélisation statistique</h3><ul><li>wikistat <a href="http://wikistat.fr/pdf/st-m-modlin-regmult.pdf">Régression linéaire multiple</a> et <a href="http://wikistat.fr/pdf/st-m-modlin-reglog.pdf">Régression logistique</a></li></ul></div>
+      <div class="card"><h3 style="margin-top:0">Analyse factorielle (ACP)</h3><ul><li><a href="https://eric.univ-lyon2.fr/~ricco/cours/slides/ACP.pdf">Tutoriel sur l'ACP</a></li><li>wikistat <a href="http://wikistat.fr/pdf/st-l-des-multi.pdf">Introduction à l'ACP</a></li><li><a href="https://www.youtube.com/user/HussonFrancois">Analyse de données avec FactoMineR</a> (vidéos)</li></ul></div>
+      <div class="card"><h3 style="margin-top:0">Programmation</h3><ul><li><a href="https://eric.univ-lyon2.fr/~ricco/cours/cours_programmation_R.html">Introduction à la programmation sous R</a></li></ul></div>
+      <div class="card"><h3 style="margin-top:0">Bases de données relationnelles</h3><ul><li><a href="https://eric.univ-lyon2.fr/jdarmont/?page_id=447">Bases de données</a></li><li><a href="https://eric.univ-lyon2.fr/jdarmont/?page_id=3142">Bases de données avancées</a></li></ul></div>
+      <div class="card"><h3 style="margin-top:0">Langages R et Python</h3><ul><li><a href="https://github.com/wikistat/Intro-R">Introduction à R</a> (wikistat)</li><li><a href="https://www.youtube.com/user/HussonFrancois">Statistique avec R</a> (vidéos)</li><li><a href="https://github.com/wikistat/Intro-Python">Introduction à Python</a> (wikistat)</li></ul></div>
+    </div>
+
+    <h2>Liens utiles</h2>
+    <div class="grid grid-2 prose">
+      <div class="card">
+        <h3 style="margin-top:0">Livres</h3>
+        <ul>
+          <li><a href="https://mml-book.github.io/">Mathematics for Machine Learning</a></li>
+          <li><a href="https://www.statlearning.com/">An Introduction to Statistical Learning</a> (G. James, D. Witten, T. Hastie, R. Tibshirani)</li>
+          <li><a href="https://web.stanford.edu/~hastie/Papers/ESLII.pdf">The Elements of Statistical Learning</a> (T. Hastie, R. Tibshirani, J. Friedman, 2009)</li>
+          <li>Pattern Recognition and Machine Learning (C.M. Bishop, 2006)</li>
+        </ul>
+        <h3>Sites</h3>
+        <ul><li><a href="http://wikistat.fr/">wikistat.fr</a></li><li><a href="https://github.com/wikistat/">github.com/wikistat</a></li></ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Les métiers de la statistique</h3>
+        <ul>
+          <li>Zoom ONISEP sur les métiers des maths et de l'informatique : <a href="https://eric.univ-lyon2.fr/jjacques/Download/ZOOM_METIERS_MATHS.pdf">pdf</a></li>
+          <li>Zoom ONISEP - SFDS sur les métiers de la statistique : <a href="https://eric.univ-lyon2.fr/jjacques/Download/Metiers_de_la_Stat.pdf">pdf</a></li>
+          <li>Clip du MEDEF « Beau Travail » : <a href="https://www.youtube.com/watch?v=CvupVcSyK68">data scientist</a></li>
+          <li>Une série de posters sur les métiers de la statistique : <a href="https://eric.univ-lyon2.fr/jjacques/Download/posters_metiers.pdf">pdf</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <span>&copy; <span id="y">2026</span> Julien Jacques &middot; Université Lumière Lyon 2</span>
+      <span><a href="https://scholar.google.fr/citations?user=wD9lj5MAAAAJ&hl=fr">Scholar</a> &middot; <a href="https://cv.hal.science/julien-jacques">HAL</a> &middot; <a href="https://github.com/JuJacques">GitHub</a> &middot; <a href="https://orcid.org/0000-0003-4808-2781">ORCID</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
