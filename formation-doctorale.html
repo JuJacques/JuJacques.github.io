@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Machine Learning avec R · Julien Jacques</title>
+  <meta name="description" content="Julien Jacques, Full Professor in Statistics at Université Lumière Lyon 2.">
+  <meta name="author" content="Julien Jacques">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b59c3'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>JJ</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">Julien <span>Jacques</span></a>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="const l=document.querySelector('.nav-links');l.classList.toggle('open');this.setAttribute('aria-expanded',l.classList.contains('open'))">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="software.html">Software</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="malia.html">M2 MALIA</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <p><a href="teaching.html">&larr; Ressources d'enseignement</a></p>
+    <p class="section-label">Formations doctorales &middot; Université de Lyon</p>
+    <h1 class="page-title">Machine Learning avec R</h1>
+    <p class="page-lead">Supports des formations doctorales de l'Université de Lyon.</p>
+
+    <div class="grid grid-2 prose">
+      <div class="card">
+        <h3 style="margin-top:0">Introduction au Machine Learning avec R</h3>
+        <p class="muted" style="margin:0"><a href="https://www.universite-lyon.fr/a43-1-introduction-au-data-mining-avec-le-logiciel-r-14h-82671.kjsp?RH=1486387503782">Formation doctorale Université de Lyon</a></p>
+        <ul>
+          <li>Introduction : <a href="Download/Cours/Introduction-DataMining.pdf">slides</a></li>
+          <li>ACP : <a href="Download/Cours/ACP.pdf">slides</a></li>
+          <li>Clustering : <a href="Download/Cours/Clustering.pdf">slides</a></li>
+          <li>Classification : <a href="Download/Cours/Classification-intro.pdf">intro + kNN</a> et <a href="Download/Cours/Classification-randomForest.pdf">random forest</a></li>
+          <li>Exercices d'application : <a href="Download/Cours/DataMining-TDclustering.pdf">TD1 clustering</a> (fichier <a href="Download/Cours/mnist.R">mnist.R</a> pour manipuler les données MNIST), <a href="Download/Cours/DataMining-TDclassification.pdf">TD2 classification</a>, <a href="Download/Cours/DataMining-TDcomplet.pdf">TD complet 1</a>, <a href="Download/Cours/DataMining-TDcomplet2.pdf">TD complet 2</a>, <a href="Download/Cours/LPro-CESTAT-Exam-2019.pdf">Exam 2019</a></li>
+          <li>Jeux de données : <a href="Download/DataSet/autos.xls">autos.xls</a>, <a href="Download/DataSet/VisaPremier.txt">VisaPremier.txt</a>, <a href="Download/DataSet/MNIST.Rdata">MNIST.Rdata</a>, <a href="Download/DataSet/MNIST-test.Rdata">MNIST-test.Rdata</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Machine Learning sous R</h3>
+        <p class="muted" style="margin:0"><a href="https://www.universite-lyon.fr/a43-2-machine-learning-avec-r-14h-120692.kjsp?RH=1486387503782">Formation doctorale Université de Lyon</a></p>
+        <ul>
+          <li>Régression en grande dimension : <a href="Download/Cours/Regression-HD.pdf">slides</a></li>
+          <li>Classification : <a href="Download/Cours/Classification-intro.pdf">introduction</a>, <a href="Download/Cours/Classification-randomForest.pdf">random forest</a>, <a href="Download/Cours/Classification-RegressionLogistique.pdf">régression logistique</a>, <a href="Download/Cours/ReseauxDeNeurones.pdf">réseaux de neurones</a>, <a href="Download/Cours/Classification-SVM.pdf">SVM</a></li>
+          <li>TD : <a href="Download/Cours/Big-Data-Mining-TP5.pdf">Régression en grande dimension</a>, <a href="Download/Cours/DataMining-TDclassification-niveau2.pdf">Classification MNIST</a></li>
+          <li>Fichiers utiles : <a href="Download/DataSet/vehicules.txt">vehicules.txt</a>, <a href="Download/Cours/mnist.R">mnist.R</a> pour manipuler les données MNIST, <a href="Download/DataSet/MNIST.Rdata">MNIST.Rdata</a>, <a href="Download/DataSet/MNIST-test.Rdata">MNIST-test.Rdata</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Logiciels de statistique</h3>
+        <ul><li>Une introduction à R : <a href="Download/Cours/Introduction-R.pdf">manuel</a> ou <a href="Download/Cours/Introduction-R-Rmd.pdf">slides</a></li></ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Liens</h3>
+        <ul>
+          <li>L'essentiel des probabilités pour la statistique : <a href="http://wikistat.fr/pdf/st-l-inf-probas.pdf">wikistat</a></li>
+          <li>Nombreux cours et tutoriels de statistique et data mining de <a href="http://eric.univ-lyon2.fr/~ricco/">Ricco Rakotomalala</a> (Lyon 2)</li>
+          <li>Cours de statistique de <a href="http://www.math.univ-toulouse.fr/~besse/">Philippe Besse</a> (Toulouse) :
+            <a href="https://www.math.univ-toulouse.fr/~baccini/zpedago/asde.pdf">statistiques descriptives</a>,
+            <a href="http://www.math.univ-toulouse.fr/~besse/pub/modlin.pdf">modélisation statistique</a>,
+            <a href="http://www.math.univ-toulouse.fr/~besse/pub/Explo_stat.pdf">statistique exploratoire</a></li>
+        </ul>
+      </div>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <span class="footer-logos"><a href="https://www.univ-lyon2.fr/"><img src="assets/img/logo-lyon2.png" alt="Université Lumière Lyon 2" height="34"></a><a href="https://eric.univ-lyon2.fr/"><img src="assets/img/logo-eric.png" alt="Laboratoire ERIC" height="34"></a><span>&copy; <span id="y">2026</span> Julien Jacques</span></span>
+      <span><a href="https://scholar.google.fr/citations?user=wD9lj5MAAAAJ&hl=fr">Scholar</a> &middot; <a href="https://cv.hal.science/julien-jacques">HAL</a> &middot; <a href="https://github.com/JuJacques">GitHub</a> &middot; <a href="https://orcid.org/0000-0003-4808-2781">ORCID</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>

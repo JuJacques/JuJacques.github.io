@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apprentissage non supervisé · Julien Jacques</title>
+  <meta name="description" content="Julien Jacques, Full Professor in Statistics at Université Lumière Lyon 2.">
+  <meta name="author" content="Julien Jacques">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b59c3'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>JJ</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">Julien <span>Jacques</span></a>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="const l=document.querySelector('.nav-links');l.classList.toggle('open');this.setAttribute('aria-expanded',l.classList.contains('open'))">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="software.html">Software</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="malia.html">M2 MALIA</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <p><a href="teaching.html">&larr; Ressources d'enseignement</a></p>
+    <p class="section-label">M1 MIASHS &middot; Université Lyon 2</p>
+    <h1 class="page-title">Apprentissage non supervisé</h1>
+    <p class="page-lead">Supports du cours de M1 MIASHS.</p>
+
+    <div class="grid grid-2 prose">
+      <div class="card">
+        <h3 style="margin-top:0">ACP</h3>
+        <ul><li><a href="Download/Cours/ACP.pdf">Slides</a></li></ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">MDS et t-SNE</h3>
+        <ul>
+          <li><a href="Download/Cours/tSNE-MDS.pdf">Slides</a></li>
+          <li>TD 1 : représenter les données <a href="Download/DataSet/MNIST.Rdata">MNIST.Rdata</a>. La fonction <a href="Download/Cours/show_digit.R">show_digit.R</a> permet d'afficher une image à partir d'un vecteur de données. <a href="Download/Cours/TD-MDS.R">Correction</a></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Clustering (k-means, CAH…)</h3>
+        <ul>
+          <li><a href="Download/Cours/Clustering.pdf">Slides</a></li>
+          <li>TD : implémentez l'algorithme des k-means</li>
+          <li>TD : réaliser un clustering sur les données MNIST, avec l'ensemble des méthodes vues en cours. Comparer les avantages et inconvénients pratiques de chacune.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Clustering (modèles de mélange)</h3>
+        <ul><li><a href="Download/Cours/MBCC-part1.pdf">Slides</a></li></ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Contrôle de connaissances</h3>
+        <ul><li>Projet</li><li>Examen</li></ul>
+      </div>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <span class="footer-logos"><a href="https://www.univ-lyon2.fr/"><img src="assets/img/logo-lyon2.png" alt="Université Lumière Lyon 2" height="34"></a><a href="https://eric.univ-lyon2.fr/"><img src="assets/img/logo-eric.png" alt="Laboratoire ERIC" height="34"></a><span>&copy; <span id="y">2026</span> Julien Jacques</span></span>
+      <span><a href="https://scholar.google.fr/citations?user=wD9lj5MAAAAJ&hl=fr">Scholar</a> &middot; <a href="https://cv.hal.science/julien-jacques">HAL</a> &middot; <a href="https://github.com/JuJacques">GitHub</a> &middot; <a href="https://orcid.org/0000-0003-4808-2781">ORCID</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
