@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software · Julien Jacques</title>
+  <meta name="description" content="Julien Jacques, Full Professor in Statistics at Université Lumière Lyon 2.">
+  <meta name="author" content="Julien Jacques">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b59c3'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>JJ</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">Julien <span>Jacques</span></a>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="const l=document.querySelector('.nav-links');l.classList.toggle('open');this.setAttribute('aria-expanded',l.classList.contains('open'))">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="software.html" aria-current="page">Software</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="malia.html">M2 MALIA</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <p class="section-label">Software</p>
+    <h1 class="page-title">Software</h1>
+    <p class="page-lead">R and Matlab packages implementing methods from my research. More code on <a href="https://github.com/JuJacques">GitHub</a>.</p>
+    <div class="grid grid-2">
+      <div class="card soft">
+        <span class="lang">R</span>
+        <h3>FREG</h3>
+        <p>Regression models for continuous, nominal or ordinal output with functional covariates.</p>
+        <div class="pills"><a class="pill" href="https://github.com/JuJacques/Functional-Data">GitHub</a></div>
+      </div>
+      <div class="card soft">
+        <span class="lang">R</span>
+        <h3>mixedClust</h3>
+        <p>Co-clustering algorithm for mixed data.</p>
+        <div class="pills"><a class="pill" href="https://cran.r-project.org/web/packages/mixedClust">CRAN</a></div>
+      </div>
+      <div class="card soft">
+        <span class="lang">R</span>
+        <h3>funLBM</h3>
+        <p>Co-clustering algorithm for functional data.</p>
+        <div class="pills"><a class="pill" href="https://cran.r-project.org/web/packages/funLBM">CRAN</a></div>
+      </div>
+      <div class="card soft">
+        <span class="lang">R</span>
+        <h3>ordinalClust</h3>
+        <p>Classification, clustering and co-clustering algorithms for ordinal data.</p>
+        <div class="pills"><a class="pill" href="https://cran.r-project.org/web/packages/ordinalClust/index.html">CRAN</a></div>
+      </div>
+      <div class="card soft">
+        <span class="lang">R</span>
+        <h3>funFEM</h3>
+        <p>Clustering of functional data within a discriminative functional subspace.</p>
+        <div class="pills"><a class="pill" href="https://cran.r-project.org/web/packages/funFEM/index.html">CRAN</a></div>
+      </div>
+      <div class="card soft">
+        <span class="lang">R</span>
+        <h3>funHDDC</h3>
+        <p>Clustering of uni- or multivariate functional data within group-specific functional subspaces.</p>
+        <div class="pills"><a class="pill" href="https://cran.r-project.org/web/packages/funHDDC/index.html">CRAN</a></div>
+      </div>
+      <div class="card soft">
+        <span class="lang">R</span>
+        <h3>clere</h3>
+        <p>Variable clustering approach for high-dimensional linear regression.</p>
+        <div class="pills"><a class="pill" href="https://cran.r-project.org/web/packages/clere/index.html">CRAN</a></div>
+      </div>
+      <div class="card soft">
+        <span class="lang">R</span>
+        <h3>Rankcluster</h3>
+        <p>Clustering tool for ranking data, including multivariate and partial rankings.</p>
+        <div class="pills"><a class="pill" href="https://cran.r-project.org/web/packages/Rankcluster/index.html">CRAN</a></div>
+      </div>
+      <div class="card soft">
+        <span class="lang">R</span>
+        <h3>AdaptReg</h3>
+        <p>Transfer a regression model from one population to another one.</p>
+        <div class="pills"><a class="pill" href="https://eric.univ-lyon2.fr/jjacques/Download/Soft/AdaptReg_1.0.tar.gz">Download .tar.gz</a></div>
+      </div>
+      <div class="card soft">
+        <span class="lang">R &amp; Matlab</span>
+        <h3>Sensitivity analysis</h3>
+        <p>R function for sensitivity analysis of models with dependent inputs, and SAinterface, a Matlab toolbox computing sensitivity indices with conventional methods (Sobol, FAST…) and with a special method for dependent inputs.</p>
+        <div class="pills"><a class="pill" href="https://eric.univ-lyon2.fr/jjacques/Download/Soft/sensitivity-dependent.r">R function</a><a class="pill" href="https://eric.univ-lyon2.fr/jjacques/Download/Soft/SAinterface-v2.zip">Matlab .zip</a><a class="pill" href="https://eric.univ-lyon2.fr/jjacques/Download/Soft/SAinterface-v2.tar">Matlab .tar</a></div>
+      </div>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <span>&copy; <span id="y">2026</span> Julien Jacques &middot; Université Lumière Lyon 2</span>
+      <span><a href="https://scholar.google.fr/citations?user=wD9lj5MAAAAJ&hl=fr">Scholar</a> &middot; <a href="https://cv.hal.science/julien-jacques">HAL</a> &middot; <a href="https://github.com/JuJacques">GitHub</a> &middot; <a href="https://orcid.org/0000-0003-4808-2781">ORCID</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
