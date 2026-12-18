@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Julien Jacques</title>
+  <meta name="description" content="Julien Jacques, Full Professor in Statistics at Université Lumière Lyon 2.">
+  <meta name="author" content="Julien Jacques">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232b59c3'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>JJ</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="index.html">Julien <span>Jacques</span></a>
+      <button class="menu-toggle" aria-label="Menu" aria-expanded="false" onclick="const l=document.querySelector('.nav-links');l.classList.toggle('open');this.setAttribute('aria-expanded',l.classList.contains('open'))">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="software.html">Software</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+        <li><a href="malia.html">M2 MALIA</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <img src="https://eric.univ-lyon2.fr/jjacques/images/image.jpg" alt="Portrait of Julien Jacques" width="220" height="260">
+      <div>
+        <p class="section-label">Statistics &amp; Machine Learning</p>
+        <h1>Julien Jacques</h1>
+        <p class="role"><strong>Full Professor in Statistics</strong> at <a href="https://www.univ-lyon2.fr/">Université Lumière Lyon 2</a>, director of the <a href="https://eric.univ-lyon2.fr/">ERIC</a> laboratory.</p>
+        <div class="pills">
+        <a class="pill primary" href="https://eric.univ-lyon2.fr/jjacques/Download/CV_JulienJACQUES.pdf">Download CV</a>
+        <a class="pill" href="https://scholar.google.fr/citations?user=wD9lj5MAAAAJ&hl=fr">Google Scholar</a>
+        <a class="pill" href="https://cv.hal.science/julien-jacques">HAL</a>
+        <a class="pill" href="https://github.com/JuJacques">GitHub</a>
+        <a class="pill" href="https://orcid.org/0000-0003-4808-2781">ORCID</a>
+        <a class="pill" href="https://www.linkedin.com/in/pr-julien-jacques">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid grid-3">
+      <div class="card role-card">
+        <div class="icon">&#9670;</div>
+        <h3>Lab director</h3>
+        <p>Director of the <a href="https://eric.univ-lyon2.fr/">ERIC</a> laboratory at Université Lumière Lyon 2.</p>
+      </div>
+      <div class="card role-card">
+        <div class="icon">&#9998;</div>
+        <h3>Associate editor</h3>
+        <p><a href="https://link.springer.com/journal/11634">Advances in Data Analysis and Classification</a>, <a href="https://link.springer.com/journal/357">Journal of Classification</a> and <a href="https://onlinelibrary.wiley.com/journal/19321872">Statistical Analysis and Data Mining</a>.</p>
+      </div>
+      <div class="card role-card">
+        <div class="icon">&#9733;</div>
+        <h3>Master's director</h3>
+        <p>Director of the <a href="malia.html">MALIA</a> Master (MAchine Learning for Artificial Intelligence).</p>
+      </div>
+    </section>
+
+    <h2>Research interests</h2>
+    <ul class="tags">
+      <li>Statistical learning</li>
+      <li>Clustering, classification, regression</li>
+      <li>Functional data</li>
+      <li>Categorical, ordinal &amp; rank data</li>
+      <li>Transfer learning</li>
+      <li>Sensitivity analysis</li>
+      <li>Applications to social &amp; life sciences</li>
+    </ul>
+
+    <h2>Explore</h2>
+    <div class="grid grid-3">
+      <a class="card role-card" href="research.html"><h3>Research &rarr;</h3><p>Topics, current and former PhD students.</p></a>
+      <a class="card role-card" href="publications.html"><h3>Publications &rarr;</h3><p>Journal articles, conference papers, preprints and theses.</p></a>
+      <a class="card role-card" href="software.html"><h3>Software &rarr;</h3><p>R and Matlab packages implementing my methods.</p></a>
+      <a class="card role-card" href="teaching.html"><h3>Teaching &rarr;</h3><p>Course material in statistics and machine learning (in French).</p></a>
+    </div>
+
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <div class="card">
+        <p class="section-label">Office</p>
+        <address>Laboratoire ERIC, office K063<br>5 avenue Pierre Mendès France<br>69676 Bron Cedex, France</address>
+      </div>
+      <div class="card">
+        <p class="section-label">Phone</p>
+        <p style="margin:0">+33 4 78 77 44 03</p>
+      </div>
+    </div>
+
+  </main>
+  <footer class="site-footer">
+    <div class="inner">
+      <span>&copy; <span id="y">2026</span> Julien Jacques &middot; Université Lumière Lyon 2</span>
+      <span><a href="https://scholar.google.fr/citations?user=wD9lj5MAAAAJ&hl=fr">Scholar</a> &middot; <a href="https://cv.hal.science/julien-jacques">HAL</a> &middot; <a href="https://github.com/JuJacques">GitHub</a> &middot; <a href="https://orcid.org/0000-0003-4808-2781">ORCID</a></span>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+</body>
+</html>
